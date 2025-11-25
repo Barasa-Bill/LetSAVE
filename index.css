@@ -1,0 +1,170 @@
+/* ================================
+   GLOBAL STYLES
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f9f4ef; /* soft cream background */
+    color: #3b2f2f; /* deep brown */
+}
+
+/* Color palette:
+   - Gold: #d4a857
+   - Dark Brown: #3b2f2f
+   - Medium Brown: #5a4634
+   - Cream: #f9f4ef
+*/
+
+
+/* ================================
+   HEADER
+================================ */
+.header {
+    width: 100%;
+    padding: 20px 50px;
+    background: #3b2f2f; 
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #d4a857;
+}
+
+.nav-links a {
+    margin-left: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    color: #f9f4ef;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #d4a857;
+}
+
+.login-btn {
+    padding: 8px 15px;
+    border: 1px solid #d4a857;
+    border-radius: 6px;
+}
+
+.login-btn:hover {
+    background: #d4a857;
+    color: #3b2f2f;
+    font-weight: 600;
+}
+
+
+/* ================================
+   HERO SECTION
+================================ */
+.hero {
+    margin-top: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 100px;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #3b2f2f;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #5a4634;
+    margin-bottom: 30px;
+    max-width: 520px;
+}
+
+.cta-btn {
+    padding: 14px 25px;
+    background: #d4a857;
+    color: #3b2f2f;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.cta-btn:hover {
+    background: #e2b96a;
+    transform: translateY(-3px);
+}
+
+/* Hero Graphic */
+.hero-graphic img {
+    width: 300px;
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
+
+
+/* ================================
+   RESPONSIVENESS
+================================ */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 30px;
+    }
+
+    .hero-graphic img {
+        width: 240px;
+        margin-top: 20px;
+    }
+
+    .nav-links a {
+        margin-left: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        padding: 15px 20px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+}

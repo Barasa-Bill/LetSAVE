@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LetSAVE | Dashboard</title>
+    <link rel="stylesheet" href="home.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR (Navigation) -->
+    <aside class="sidebar">
+        <h2 class="logo">Let<span>SAVE</span></h2>
+
+        <ul class="menu">
+            <li><a href="home.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+            <li><a href="lessons.html"><i class="fa-solid fa-book"></i> Lessons</a></li>
+            <li><a href="quiz.html"><i class="fa-solid fa-clipboard-check"></i> Quizzes</a></li>
+            <li><a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+        </ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <header class="topbar">
+            <h1>Dashboard Overview</h1>
+        </header>
+
+        <section class="grid">
+
+            <!-- Savings Calculator -->
+            <div class="card">
+                <h2><i class="fa-solid fa-calculator"></i> Savings Calculator</h2>
+
+                <label>Monthly Income (KSH)</label>
+                <input type="number" id="income">
+
+                <label>Monthly Expenses (KSH)</label>
+                <input type="number" id="expenses">
+
+                <label>Savings Goal (KSH)</label>
+                <input type="number" id="goal">
+
+                <button onclick="calculateSavings()">Calculate</button>
+
+                <p id="result"></p>
+            </div>
+
+            <!-- Budget Summary -->
+            <div class="card">
+                <h2><i class="fa-solid fa-wallet"></i> Budget Summary</h2>
+
+                <ul>
+                    <li>Income: <span id="sumIncome">KSH 0</span></li>
+                    <li>Expenses: <span id="sumExpense">KSH 0</span></li>
+                    <li>Balance: <span id="sumBalance">KSH 0</span></li>
+                </ul>
+            </div>
+
+            <!-- Learning Progress -->
+            <div class="card">
+                <h2><i class="fa-solid fa-graduation-cap"></i> Learning Progress</h2>
+
+                <p>Lessons Completed: 3 / 10</p>
+                <div class="progress"><div class="bar" style="width: 30%;"></div></div>
+
+                <p>Quizzes Completed: 1 / 5</p>
+                <div class="progress"><div class="bar" style="width: 20%;"></div></div>
+            </div>
+
+            <!-- Daily Tip -->
+            <div class="card">
+                <h2><i class="fa-solid fa-lightbulb"></i> Daily Money Tip</h2>
+                <p id="tip">Loading...</p>
+            </div>
+
+            <!-- Analytics Placeholder -->
+            <div class="card wide">
+                <h2><i class="fa-solid fa-chart-line"></i> Financial Analytics</h2>
+                <p class="coming">Advanced analytics coming soon...</p>
+                <div class="analytics-box"></div>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="home.js"></script>
+
+</body>
+</html>

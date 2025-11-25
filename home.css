@@ -1,0 +1,266 @@
+/* ================================
+   GLOBAL STYLES
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #f9f4ef; /* Soft cream */
+    color: #3b2f2f;       /* Deep brown */
+    display: flex;
+}
+
+/* Color palette:
+   Gold: #d4a857
+   Dark Brown: #3b2f2f
+   Medium Brown: #5a4634
+   Light Cream: #f9f4ef
+*/
+
+
+/* ================================
+   SIDEBAR
+================================ */
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background: #3b2f2f;
+    color: #f9f4ef;
+    padding: 30px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-shadow: 4px 0 12px rgba(0, 0, 0, 0.25);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.logo span {
+    color: #d4a857;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+}
+
+.menu li {
+    margin: 20px 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #f9f4ef;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 10px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.menu a:hover {
+    background: #5a4634;
+    color: #d4a857;
+    transform: translateX(6px);
+}
+
+
+/* ================================
+   MAIN AREA
+================================ */
+.main {
+    margin-left: 240px;
+    width: calc(100% - 240px);
+    padding: 30px;
+}
+
+
+/* ================================
+   TOPBAR
+================================ */
+.topbar {
+    background: #fff;
+    padding: 18px 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+}
+
+.topbar h1 {
+    font-size: 26px;
+    color: #3b2f2f;
+}
+
+
+/* ================================
+   GRID LAYOUT
+================================ */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* ================================
+   CARD STYLING
+================================ */
+.card {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    backdrop-filter: blur(6px);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+.card h2 {
+    color: #3b2f2f;
+    margin-bottom: 18px;
+    font-size: 20px;
+}
+
+.card h2 i {
+    color: #d4a857;
+    margin-right: 8px;
+    font-size: 18px;
+}
+
+.card.wide {
+    grid-column: span 3;
+}
+
+
+/* ================================
+   FORM ELEMENTS
+================================ */
+label {
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px;
+    border-radius: 8px;
+    border: 1px solid #bfae9b;
+    background: #f7f2ea;
+    color: #3b2f2f;
+}
+
+input:focus {
+    border-color: #d4a857;
+    outline: none;
+}
+
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #d4a857;
+    border: none;
+    font-weight: 700;
+    color: #3b2f2f;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #e2b96a;
+    transform: translateY(-3px);
+}
+
+
+/* ================================
+   PROGRESS BAR
+================================ */
+.progress {
+    width: 100%;
+    height: 12px;
+    background: #e0d5c5;
+    border-radius: 6px;
+    margin: 6px 0 18px;
+}
+
+.bar {
+    height: 100%;
+    background: #d4a857;
+    border-radius: 6px;
+}
+
+
+/* ================================
+   ANALYTICS BOX
+================================ */
+.analytics-box {
+    background: #f1e3c7;
+    height: 220px;
+    border-radius: 12px;
+    border: 2px dashed #d4a857;
+}
+
+.coming {
+    font-style: italic;
+    color: #5a4634;
+    margin-bottom: 12px;
+}
+
+
+/* ================================
+   RESPONSIVENESS
+================================ */
+@media (max-width: 1000px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .card.wide {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 700px) {
+    .sidebar {
+        width: 200px;
+    }
+
+    .main {
+        margin-left: 200px;
+        width: calc(100% - 200px);
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card.wide {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 550px) {
+    .sidebar {
+        display: none;
+    }
+
+    .main {
+        margin-left: 0;
+        width: 100%;
+    }
+}
